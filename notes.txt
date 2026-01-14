@@ -1,0 +1,56 @@
+    <Route path="/signup" element={<SignupPage />} />
+- Sign up page
+- Name, Email address, Password, OTP
+
+    <Route path="/login" element={<LoginPage />} />
+- Login page
+- Email address and Password
+
+    <Route path="/dashboard" element={<LandingPage />} />
+
+    
+    <Route path="/confirmation" element={<ConfirmPage />} />
+
+
+    <Route path="/payments" element={<PaymentPage />} />
+- Landing page
+- Navigation Bar
+
+    <Route path="/dashboard/book" element={<BookingPage />} />
+- View and select available times and dates
+
+<Route path="/dashboard/Confirmation" element={<ConfimationPage />} />
+- View summary of booking
+- Input Contact details
+- Input Vehicle details
+- Proceed to Summary page
+
+  <Route path="/dashboard/rates" element={<SummaryPage />} />
+- summary of booking 
+  - slot number
+  - date and time
+  - contact and Vehicle details
+  - total amount
+- checkout button
+
+    <Route path="/dashboard/rates" element={<RatesPage />} />
+- View Rates
+
+    <Route path="/dashboard/services" element={<ServicesPage />} />
+- View Services
+
+    <Route path="/dashboard/cancellation" element={<CancellationPage />} />
+- View Cancellation terms and conditions
+
+      <Route path="/confirmed" element={<ConfirmedPage />} />
+- summary of booking
+- show QR code entry and exit
+
+
+      <Route path="/admin" element={<AdminPage />} />
+      <Route path="/dashboard/book" element={<BookingPage />} />
+      <Route path="/dashboard/rates" element={<RatesPage />} />
+      <Route path="/dashboard/services" element={<ServicesPage />} />
+
+
+         <Route path="/admin" element={<AdminPage />} />

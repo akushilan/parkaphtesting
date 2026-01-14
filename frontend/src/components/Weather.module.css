@@ -1,0 +1,121 @@
+.weatherWidget {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  padding: 1rem 2rem;
+  border-radius: 12px;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #ffd700;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.currentBlock,
+.forecastBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.cityName {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.weatherMain {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.temp {
+  font-size: 1.4rem;
+}
+
+.condition {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: #ccc;
+  margin-top: 0.5rem;
+}
+
+.forecast {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.weatherWidget {
+  border-left: 1px dashed #ffd700;
+}
+
+.forecastStrip {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: #000; /* match main div */
+  border-radius: 12px;
+  border: 1px dashed #ffd700; /* caution-tape accent */
+  overflow-x: auto;
+}
+
+.forecastStrip {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: #000; /* same as main card */
+  border-radius: 12px;
+  border: 2px dashed #ffd700; /* same yellow border */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  overflow-x: auto;
+}
+
+.forecastCard {
+  flex: 1;
+  min-width: 100px;
+  background-color: #000; /* match parent card */
+  border: 1px solid #ffd700; /* inner card border */
+  border-radius: 8px;
+  padding: 0.5rem;
+  text-align: center;
+  color: #ffd700; /* consistent text color */
+  font-size: 0.75rem;
+}
+
+.forecastCard img {
+  width: 32px;
+  height: 32px;
+}
+
+.dayLabel {
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+
+.tempRange {
+  font-size: 0.8rem;
+}
+
+.conditionText {
+  font-style: italic;
+  color: #ccc;
+  margin-top: 0.3rem;
+}
+
+@media (max-width: 600px) {
+  .forecastStrip {
+    flex-wrap: nowrap;
+    overflow-x: scroll;
+  }
+}
